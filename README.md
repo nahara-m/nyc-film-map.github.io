@@ -1,2 +1,3 @@
 - Data collected from Wikipedia/Wikidata
-- HTML code built with Claude Code (Opus 5.5)
+- Map HTML code built with Claude Code (Opus 5.5)
+- the movie-location CSV data is added using a notebook in another project (which also collects the data)
