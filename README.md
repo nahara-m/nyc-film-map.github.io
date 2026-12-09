@@ -1,2 +1,2 @@
 - Data collected from Wikipedia/Wikidata
-- HTML code built with Claude Code
+- HTML code built with Claude Code (Opus 5.5)
